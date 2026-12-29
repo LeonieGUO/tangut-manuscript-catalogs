@@ -6,13 +6,11 @@
 
 A unified, machine-readable bibliographic index and cross-catalog shelfmark concordance for **extant Tangut (Xixia) and Khara-Khoto manuscripts and xylographs**, comprising **28,045 entries across 11 catalog systems** and powering the *Extant Tangut Manuscripts Search* module of **[Vyutpatti (ཚིག་དོན་རིག་པ།)](https://leonieguo.github.io/vyutpatti/#catalog)**.
 
-All catalog inventories, abbreviations, sigla, and bibliographic citations in this repository adhere to **Dorji Wangchuk, *Hamburg Manual of Style for Tibetology (HMST)*, version of November 3, 2026** (WANGCHUK 2026).
-
 ---
 
 ## 1. Dataset Inventory (28,045 Entries Across 11 Catalog Systems)
 
-| # | Source ID | Catalog / Concordance | Entries | Languages / Scripts | HMST Short Reference(s) | Dataset File |
+| # | Source ID | Catalog / Concordance | Entries | Languages / Scripts | Short Reference(s) | Dataset File |
 |---:|---|---|---:|---|---|---|
 | 1 | `zhang2024` | General Catalog of Extant Tangut and Khara-Khoto Manuscripts (21 Holdings, pp. 2–793) | **19,974** | Chinese, Japanese, English, Russian | ZHANG 2024 | [`data/tangut_catalog_zhang2024.json.gz`](data/tangut_catalog_zhang2024.json.gz) |
 | 2 | `iom_inv` | IOM RAS Inventory Numbers (`Инв. №` / `Inv. No. 1–8355`) with IDP & EAP Links | **4,097** | Russian, English, Chinese, Tangut | WEST 2011–2026i | [`data/by_source/iom_inv.json`](data/by_source/iom_inv.json) |
@@ -55,9 +53,9 @@ All catalog inventories, abbreviations, sigla, and bibliographic citations in th
 
 ---
 
-## 2. Abbreviations and Bibliography (HMST 2026 Standard)
+## 2. Abbreviations and Bibliography
 
-Formatted in strict accordance with **Dorji Wangchuk, *Hamburg Manual of Style for Tibetology (HMST)*, version of November 3, 2026** (WANGCHUK 2026, §§15–17). A standalone copy and BibTeX file are provided in [`BIBLIOGRAPHY.md`](BIBLIOGRAPHY.md) and [`catalogs.bib`](catalogs.bib).
+A standalone copy and BibTeX file are provided in [`BIBLIOGRAPHY.md`](BIBLIOGRAPHY.md) and [`catalogs.bib`](catalogs.bib).
 
 ### Abbreviations and Sigla
 
@@ -66,7 +64,6 @@ Formatted in strict accordance with **Dorji Wangchuk, *Hamburg Manual of Style f
 | BL | British Library, London |
 | BM | British Museum, London (historical shelfmarks for Stein Khara-Khoto manuscripts, now held at BL under `Or. 12380`) |
 | EAP | Endangered Archives Programme, British Library (specifically EAP140: *Preservation through digitisation of the Tangut collection at the Institute of Oriental Manuscripts, St. Petersburg*) |
-| *HMST* | *Hamburg Manual of Style for Tibetology*. See WANGCHUK 2026 |
 | IDP | International Dunhuang Programme (formerly International Dunhuang Project) |
 | IOM | Institute of Oriental Manuscripts of the Russian Academy of Sciences (Институт восточных рукописей РАН), St. Petersburg (formerly Leningrad Branch of the Institute of Oriental Studies, ЛО ИНА / ЛО ИВ АН СССР) |
 | Inv. No. | Inventory number (`Инв. №`, Инвентарный номер) in the Tangut collection of the IOM, St. Petersburg |
@@ -88,7 +85,6 @@ Formatted in strict accordance with **Dorji Wangchuk, *Hamburg Manual of Style f
 | NISHIDA 1977 | Tatsuo Nishida (西田龍雄), *Seikabun Kegonkyō III* 西夏文華嚴經 III [The Hsi-Hsia Avataṃsaka Sūtra, vol. 3]. Kyoto: Kyōto daigaku bungakubu [Faculty of Letters, Kyoto University], 1977 [contains “Seika-yaku butten mokuroku” 西夏譯佛典目錄, pp. 13–59]. |
 | TAKAKUSU & WATANABE 1924–1932 | Junjirō Takakusu (高楠順次郎) & Kaigyoku Watanabe (渡邊海旭) (eds.), *Taishō shinshū daizōkyō* 大正新脩大藏經. 85 vols. Tokyo: Taishō issaikyō kankōkai, 1924–1932. |
 | UI *ET AL.* 1934 | Hakuju Ui (宇井伯壽), Munetada Suzuki (鈴木宗忠), Yenshō Kanakura (金倉圓照), & Tōkan Tada (多田等觀) (eds.), *Chibetto daizōkyō sōmokuroku* 西藏大藏經總目錄 / *A Complete Catalogue of the Tibetan Buddhist Canons (Bkaḥ-ḥgyur and Bstan-ḥgyur)*. Sendai: Tōhoku Imperial University, 1934. |
-| WANGCHUK 2026 | Dorji Wangchuk, *Hamburg Manual of Style for Tibetology (HMST)*, version of November 3, 2026. Hamburg: Universität Hamburg, 2026. |
 | WEST 2011–2026a | Andrew West, “Outline of the 1963 Catalogue of Tangut Texts in the IOM.” BabelStone [https://www.babelstone.co.uk/Tangut/1963_Catalog.html, accessed December 29, 2026]. |
 | WEST 2011–2026b | *Id.*, “Contents of the Tangut Tripitaka.” BabelStone [https://www.babelstone.co.uk/Tangut/Tangut_Tripitaka.html, accessed December 29, 2026]. |
 | WEST 2011–2026c | *Id.*, “Nishida’s Catalogue of Tangut Translations of Buddhist Texts.” BabelStone [https://www.babelstone.co.uk/Tangut/Nishida_Catalog.html, accessed December 29, 2026]. |
