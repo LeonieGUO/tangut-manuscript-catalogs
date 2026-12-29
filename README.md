@@ -142,9 +142,3 @@ python3 scripts/fetch_babelstone_catalogs.py --fetch --raw-dir ./tmp_raw --out-d
 This repository distributes **structured bibliographic metadata, shelfmark concordances, normalized indices, and concise fair-use scholarly excerpts** strictly for non-commercial academic reference and cross-catalog discovery. Full monograph prose from copyrighted printed volumes (such as HUI & DUAN 2015, KYČANOV 1999, and NISHIDA 1977) is **not** redistributed verbatim in this public repository; researchers who possess lawful copies of those monographs may run [`scripts/parse_local_catalog_pdfs.py`](scripts/parse_local_catalog_pdfs.py) and [`scripts/build_tangut_unified_catalog.py`](scripts/build_tangut_unified_catalog.py) locally to build an untruncated SQLite index for personal research.
 
 Please cite the underlying primary catalog authors and Andrew West’s BabelStone concordances directly (see Section 2 above and [`BIBLIOGRAPHY.md`](BIBLIOGRAPHY.md)) rather than citing this index alone.
-
----
-
-## 5. AI Usage Disclosure (*HMST* §20)
-
-In accordance with *HMST* §20 (WANGCHUK 2026), the maintainer discloses that AI-assisted tooling was used to draft HTML/PDF parsing scripts, perform automated consistency audits across catalog records, and assist with high-resolution transcription checks of printed catalog pages under human philological supervision. All scholarly citations, shelfmark identifications, and textual readings in academic publications must be independently verified by the researcher against the original printed catalogs and manuscript witnesses.
