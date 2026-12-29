@@ -9,7 +9,7 @@
     "file": "data/tangut_catalog_concordances.json.gz",
     "entries": 8071,
     "invConcordanceKeys": 4097,
-    "sha256": "7b2fab2558a0523031a6834595d298fe5d6b10fbf4a7c4eb00714133232006c8"
+    "sha256": "c979273ffd4ca338fe97b82cb7f2ab81a8f01ff0b9f190d8e24d12eff72e20ad"
   },
   "sources": [
     {
@@ -70,7 +70,7 @@
       "id": "jieti2015",
       "count": 727,
       "file": "data/by_source/jieti2015.json",
-      "sha256": "2e64d2b43220ed24edddd13efba14a7cc36d37b9b161bdf051c11e25cb185714",
+      "sha256": "60c86c4af842cc1bb72364a514c8e1de282acb6e5762eb6bcf2b2821a0d42365",
       "hmstShortRef": "HUI & DUAN 2015",
       "language": "zh/bo",
       "label": "Hui Hong & Duan Yuquan 2015 Annotated Catalog of Tangut Manuscripts (727 entries)"
