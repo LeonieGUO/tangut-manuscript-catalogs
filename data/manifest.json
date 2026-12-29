@@ -2,7 +2,6 @@
   "name": "tangut-manuscript-catalogs",
   "version": "1.0.0",
   "builtAt": "2026-12-29T19:15:26.061888+00:00",
-  "bibliographyStandard": "Dorji Wangchuk, Hamburg Manual of Style for Tibetology (HMST), version of November 3, 2026 (Hamburg: Universität Hamburg, 2026)",
   "totalEntries": 28045,
   "totalCatalogSystems": 11,
   "concordanceBundle": {
@@ -17,7 +16,7 @@
       "count": 19974,
       "file": "data/tangut_catalog_zhang2024.json.gz",
       "sha256": "0b34ae8a811aa48230d4e9763223953fa4811d27985b670d2e50e54ff8fb323e",
-      "hmstShortRef": "ZHANG 2024",
+      "shortRef": "ZHANG 2024",
       "language": "zh/en/ja/ru",
       "label": "Zhang Enfu 2024 General Catalog of Extant Tangut & Khara-Khoto Manuscripts"
     },
@@ -26,7 +25,7 @@
       "count": 405,
       "file": "data/by_source/gorbacheva1963.json",
       "sha256": "83ed7dc4a613d0dfd5bf5a4d9ecc7e55e3653520f5465d234cc679682b2c9638",
-      "hmstShortRef": "GORBACHEVA & KYČANOV 1963; WEST 2011–2026a",
+      "shortRef": "GORBACHEVA & KYČANOV 1963; WEST 2011–2026a",
       "language": "ru/zh/en/txg",
       "label": "Gorbacheva & Kyčanov 1963 (405 entries incl. 60 secular Russian descriptions)"
     },
@@ -35,7 +34,7 @@
       "count": 185,
       "file": "data/by_source/grinstead1971.json",
       "sha256": "07844999f9d7935e1df656783dc5f02a71c3bb4658851c20cc6e26c7b73a1d09",
-      "hmstShortRef": "GRINSTEAD 1971; WEST 2011–2026b",
+      "shortRef": "GRINSTEAD 1971; WEST 2011–2026b",
       "language": "en/sa/zh/txg",
       "label": "Grinstead 1971 The Tangut Tripiṭaka Vols. 1–9"
     },
@@ -44,7 +43,7 @@
       "count": 314,
       "file": "data/by_source/nishida1977.json",
       "sha256": "d46f8637731fe28f8f3f378cff90a0a0119ae866ba610194ca59cb2d3546943a",
-      "hmstShortRef": "NISHIDA 1977; WEST 2011–2026c",
+      "shortRef": "NISHIDA 1977; WEST 2011–2026c",
       "language": "ja/bo/sa/zh/txg",
       "label": "Nishida 1977 Catalogue of Tangut Translations of Buddhist Texts (314 entries + 27 footnotes)"
     },
@@ -53,7 +52,7 @@
       "count": 370,
       "file": "data/by_source/kychanov1999.json",
       "sha256": "913ce66692182690803800ee685093471c5236d017fa5ee7d281add907df7f54",
-      "hmstShortRef": "KYČANOV 1999; WEST 2011–2026d/e/f/g",
+      "shortRef": "KYČANOV 1999; WEST 2011–2026d/e/f/g",
       "language": "ru/en/sa/bo/zh/txg",
       "label": "Kyčanov 1999 Titles (370 titles w/ 26 sections, Sanskrit/Tibetan Tohoku indexes, plates & notes)"
     },
@@ -62,7 +61,7 @@
       "count": 798,
       "file": "data/by_source/kychanov1999_entries.json",
       "sha256": "3868fa688f5af7611fc2d0aba08219ba43ae529e829519ace6b1ea600fd46ac6",
-      "hmstShortRef": "KYČANOV 1999; WEST 2011–2026d",
+      "shortRef": "KYČANOV 1999; WEST 2011–2026d",
       "language": "ru/en/sa/bo/zh/txg",
       "label": "Kyčanov 1999 Physical Entries (768 entries + 30 Appendix unidentified items)"
     },
@@ -71,7 +70,7 @@
       "count": 727,
       "file": "data/by_source/jieti2015.json",
       "sha256": "60c86c4af842cc1bb72364a514c8e1de282acb6e5762eb6bcf2b2821a0d42365",
-      "hmstShortRef": "HUI & DUAN 2015",
+      "shortRef": "HUI & DUAN 2015",
       "language": "zh/bo",
       "label": "Hui Hong & Duan Yuquan 2015 Annotated Catalog of Tangut Manuscripts (727 entries)"
     },
@@ -80,7 +79,7 @@
       "count": 471,
       "file": "data/by_source/iom_pressmarks.json",
       "sha256": "4653a82f70458ac33a0d3e81b5022f4f46e77b566f0bdea0a10053511e920194",
-      "hmstShortRef": "WEST 2011–2026h",
+      "shortRef": "WEST 2011–2026h",
       "language": "ru/zh/en/txg",
       "label": "IOM RAS Tang. Pressmarks Full Rowspan Concordance (471 pressmarks)"
     },
@@ -89,7 +88,7 @@
       "count": 4097,
       "file": "data/by_source/iom_inv.json",
       "sha256": "17d662f301e36174f6c881de69d2990ab7ecc7a70dfd8308fb87afef64fa8406",
-      "hmstShortRef": "WEST 2011–2026i",
+      "shortRef": "WEST 2011–2026i",
       "language": "ru/zh/en/txg",
       "label": "IOM RAS Inv. Nos. Concordance (4,097 inventory numbers w/ IDP & EAP links)"
     },
@@ -98,7 +97,7 @@
       "count": 491,
       "file": "data/by_source/tangut_titles.json",
       "sha256": "c750a105562e1e8978d3e2f31ccacb074f6f9a6e756ecdff6aca56e924dbcb7b",
-      "hmstShortRef": "WEST 2011–2026j",
+      "shortRef": "WEST 2011–2026j",
       "language": "txg/zh/en",
       "label": "BabelStone General Index of Tangut Titles (491 titles)"
     },
@@ -107,7 +106,7 @@
       "count": 213,
       "file": "data/by_source/eap140.json",
       "sha256": "273d986c0423786906ed78df27c18228ae2def1d9b6f5fab1d42f24b346b61e6",
-      "hmstShortRef": "WEST 2011–2026k",
+      "shortRef": "WEST 2011–2026k",
       "language": "en",
       "label": "British Library EAP140 Digitized Tangut Manuscripts (213 items)"
     }
