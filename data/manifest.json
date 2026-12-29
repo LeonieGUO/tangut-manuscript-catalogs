@@ -1,0 +1,243 @@
+{
+  "name": "tangut-manuscript-catalogs",
+  "version": "1.0.0",
+  "builtAt": "2026-12-29T19:15:26.061888+00:00",
+  "bibliographyStandard": "Dorji Wangchuk, Hamburg Manual of Style for Tibetology (HMST), version of November 3, 2026 (Hamburg: Universität Hamburg, 2026)",
+  "totalEntries": 28045,
+  "totalCatalogSystems": 11,
+  "concordanceBundle": {
+    "file": "data/tangut_catalog_concordances.json.gz",
+    "entries": 8071,
+    "invConcordanceKeys": 4097,
+    "sha256": "7b2fab2558a0523031a6834595d298fe5d6b10fbf4a7c4eb00714133232006c8"
+  },
+  "sources": [
+    {
+      "id": "zhang2024",
+      "count": 19974,
+      "file": "data/tangut_catalog_zhang2024.json.gz",
+      "sha256": "0b34ae8a811aa48230d4e9763223953fa4811d27985b670d2e50e54ff8fb323e",
+      "hmstShortRef": "ZHANG 2024",
+      "language": "zh/en/ja/ru",
+      "label": "Zhang Enfu 2024 General Catalog of Extant Tangut & Khara-Khoto Manuscripts"
+    },
+    {
+      "id": "gorbacheva1963",
+      "count": 405,
+      "file": "data/by_source/gorbacheva1963.json",
+      "sha256": "83ed7dc4a613d0dfd5bf5a4d9ecc7e55e3653520f5465d234cc679682b2c9638",
+      "hmstShortRef": "GORBACHEVA & KYČANOV 1963; WEST 2011–2026a",
+      "language": "ru/zh/en/txg",
+      "label": "Gorbacheva & Kyčanov 1963 (405 entries incl. 60 secular Russian descriptions)"
+    },
+    {
+      "id": "grinstead1971",
+      "count": 185,
+      "file": "data/by_source/grinstead1971.json",
+      "sha256": "07844999f9d7935e1df656783dc5f02a71c3bb4658851c20cc6e26c7b73a1d09",
+      "hmstShortRef": "GRINSTEAD 1971; WEST 2011–2026b",
+      "language": "en/sa/zh/txg",
+      "label": "Grinstead 1971 The Tangut Tripiṭaka Vols. 1–9"
+    },
+    {
+      "id": "nishida1977",
+      "count": 314,
+      "file": "data/by_source/nishida1977.json",
+      "sha256": "d46f8637731fe28f8f3f378cff90a0a0119ae866ba610194ca59cb2d3546943a",
+      "hmstShortRef": "NISHIDA 1977; WEST 2011–2026c",
+      "language": "ja/bo/sa/zh/txg",
+      "label": "Nishida 1977 Catalogue of Tangut Translations of Buddhist Texts (314 entries + 27 footnotes)"
+    },
+    {
+      "id": "kychanov1999",
+      "count": 370,
+      "file": "data/by_source/kychanov1999.json",
+      "sha256": "913ce66692182690803800ee685093471c5236d017fa5ee7d281add907df7f54",
+      "hmstShortRef": "KYČANOV 1999; WEST 2011–2026d/e/f/g",
+      "language": "ru/en/sa/bo/zh/txg",
+      "label": "Kyčanov 1999 Titles (370 titles w/ 26 sections, Sanskrit/Tibetan Tohoku indexes, plates & notes)"
+    },
+    {
+      "id": "kychanov1999_entries",
+      "count": 798,
+      "file": "data/by_source/kychanov1999_entries.json",
+      "sha256": "3868fa688f5af7611fc2d0aba08219ba43ae529e829519ace6b1ea600fd46ac6",
+      "hmstShortRef": "KYČANOV 1999; WEST 2011–2026d",
+      "language": "ru/en/sa/bo/zh/txg",
+      "label": "Kyčanov 1999 Physical Entries (768 entries + 30 Appendix unidentified items)"
+    },
+    {
+      "id": "jieti2015",
+      "count": 727,
+      "file": "data/by_source/jieti2015.json",
+      "sha256": "2e64d2b43220ed24edddd13efba14a7cc36d37b9b161bdf051c11e25cb185714",
+      "hmstShortRef": "HUI & DUAN 2015",
+      "language": "zh/bo",
+      "label": "Hui Hong & Duan Yuquan 2015 Annotated Catalog of Tangut Manuscripts (727 entries)"
+    },
+    {
+      "id": "iom_pressmarks",
+      "count": 471,
+      "file": "data/by_source/iom_pressmarks.json",
+      "sha256": "4653a82f70458ac33a0d3e81b5022f4f46e77b566f0bdea0a10053511e920194",
+      "hmstShortRef": "WEST 2011–2026h",
+      "language": "ru/zh/en/txg",
+      "label": "IOM RAS Tang. Pressmarks Full Rowspan Concordance (471 pressmarks)"
+    },
+    {
+      "id": "iom_inv",
+      "count": 4097,
+      "file": "data/by_source/iom_inv.json",
+      "sha256": "17d662f301e36174f6c881de69d2990ab7ecc7a70dfd8308fb87afef64fa8406",
+      "hmstShortRef": "WEST 2011–2026i",
+      "language": "ru/zh/en/txg",
+      "label": "IOM RAS Inv. Nos. Concordance (4,097 inventory numbers w/ IDP & EAP links)"
+    },
+    {
+      "id": "tangut_titles",
+      "count": 491,
+      "file": "data/by_source/tangut_titles.json",
+      "sha256": "c750a105562e1e8978d3e2f31ccacb074f6f9a6e756ecdff6aca56e924dbcb7b",
+      "hmstShortRef": "WEST 2011–2026j",
+      "language": "txg/zh/en",
+      "label": "BabelStone General Index of Tangut Titles (491 titles)"
+    },
+    {
+      "id": "eap140",
+      "count": 213,
+      "file": "data/by_source/eap140.json",
+      "sha256": "273d986c0423786906ed78df27c18228ae2def1d9b6f5fab1d42f24b346b61e6",
+      "hmstShortRef": "WEST 2011–2026k",
+      "language": "en",
+      "label": "British Library EAP140 Digitized Tangut Manuscripts (213 items)"
+    }
+  ],
+  "zhang2024Collections": [
+    {
+      "name": "《俄藏黑水城文獻》總目録",
+      "count": 4991,
+      "startPage": 2,
+      "endPage": 193
+    },
+    {
+      "name": "《俄藏黑水城漢文文獻釋録》總目録",
+      "count": 546,
+      "startPage": 195,
+      "endPage": 215
+    },
+    {
+      "name": "《俄藏黑水城漢文佛教文獻釋録》總目録",
+      "count": 365,
+      "startPage": 217,
+      "endPage": 230
+    },
+    {
+      "name": "《中國藏西夏文獻》總目録",
+      "count": 978,
+      "startPage": 232,
+      "endPage": 275
+    },
+    {
+      "name": "《中國國家圖書館藏西夏文獻》總目録",
+      "count": 297,
+      "startPage": 277,
+      "endPage": 289
+    },
+    {
+      "name": "《國家圖書館藏西夏文獻中漢文文獻釋録》總目録",
+      "count": 118,
+      "startPage": 291,
+      "endPage": 295
+    },
+    {
+      "name": "《西夏方塔出土文獻》總目録",
+      "count": 24,
+      "startPage": 297,
+      "endPage": 298
+    },
+    {
+      "name": "《中國藏黑水城漢文文獻》總目録",
+      "count": 2451,
+      "startPage": 300,
+      "endPage": 388
+    },
+    {
+      "name": "《中國藏黑水城漢文文獻釋録》總目録",
+      "count": 2292,
+      "startPage": 390,
+      "endPage": 474
+    },
+    {
+      "name": "《中國藏黑水城民族文字文獻》總目録",
+      "count": 305,
+      "startPage": 476,
+      "endPage": 486
+    },
+    {
+      "name": "「ハラホト出土モンゴル文書の研究」 《哈喇浩特出土蒙古文書研究》總目録",
+      "count": 226,
+      "startPage": 487,
+      "endPage": 499
+    },
+    {
+      "name": "《党項與西夏碑刻題記》總目録",
+      "count": 116,
+      "startPage": 501,
+      "endPage": 505
+    },
+    {
+      "name": "《英藏黑水城文獻》總目録",
+      "count": 4572,
+      "startPage": 507,
+      "endPage": 661
+    },
+    {
+      "name": "Tibetan Texts from Khara-khoto in The Stein Collection of the British Library 《大英圖書館藏黑水城出土的藏文文獻》總目録",
+      "count": 1066,
+      "startPage": 662,
+      "endPage": 709
+    },
+    {
+      "name": "《英藏及俄藏黑水城漢文文獻整理》總目録",
+      "count": 381,
+      "startPage": 711,
+      "endPage": 725
+    },
+    {
+      "name": "《斯坦因第三次中亞探險所獲甘肅新疆出土漢文文書 ——未經馬斯伯樂刊布的部分》",
+      "count": 232,
+      "startPage": 726,
+      "endPage": 734
+    },
+    {
+      "name": "《法藏敦煌西夏文文獻》總目録",
+      "count": 222,
+      "startPage": 736,
+      "endPage": 744
+    },
+    {
+      "name": "《法國吉美國立亞洲藝術博物館藏西夏文獻》總目録",
+      "count": 5,
+      "startPage": 746,
+      "endPage": 746
+    },
+    {
+      "name": "《日本藏西夏文文獻》總目録",
+      "count": 196,
+      "startPage": 748,
+      "endPage": 755
+    },
+    {
+      "name": "《俄藏黑水城藝術品》總目録",
+      "count": 466,
+      "startPage": 757,
+      "endPage": 774
+    },
+    {
+      "name": "世界各地散見西夏文獻、西夏文獻拍品總目録",
+      "count": 125,
+      "startPage": 776,
+      "endPage": 793
+    }
+  ]
+}
